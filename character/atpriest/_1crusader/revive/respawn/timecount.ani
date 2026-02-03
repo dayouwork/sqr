@@ -1,0 +1,93 @@
+#PVF_File
+[FRAME MAX]
+	10
+
+[FRAME000]
+	[IMAGE]
+		`common/etc/combo.img`
+		11
+	[IMAGE POS]
+		0	0
+	[DELAY]
+		40
+
+[FRAME001]
+	[IMAGE]
+		`common/etc/combo.img`
+		12
+	[IMAGE POS]
+		0	0
+	[DELAY]
+		40
+
+[FRAME002]
+	[IMAGE]
+		`common/etc/combo.img`
+		13
+	[IMAGE POS]
+		0	0
+	[DELAY]
+		40
+
+[FRAME003]
+	[IMAGE]
+		`common/etc/combo.img`
+		14
+	[IMAGE POS]
+		0	0
+	[DELAY]
+		40
+
+[FRAME004]
+	[IMAGE]
+		`common/etc/combo.img`
+		15
+	[IMAGE POS]
+		0	0
+	[DELAY]
+		40
+
+[FRAME005]
+	[IMAGE]
+		`common/etc/combo.img`
+		16
+	[IMAGE POS]
+		0	0
+	[DELAY]
+		40
+
+[FRAME006]
+	[IMAGE]
+		`common/etc/combo.img`
+		17
+	[IMAGE POS]
+		0	0
+	[DELAY]
+		40
+
+[FRAME007]
+	[IMAGE]
+		`common/etc/combo.img`
+		18
+	[IMAGE POS]
+		0	0
+	[DELAY]
+		40
+
+[FRAME008]
+	[IMAGE]
+		`common/etc/combo.img`
+		19
+	[IMAGE POS]
+		0	0
+	[DELAY]
+		40
+
+[FRAME009]
+	[IMAGE]
+		`common/etc/combo.img`
+		20
+	[IMAGE POS]
+		0	0
+	[DELAY]
+		40
